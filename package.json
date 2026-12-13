@@ -1,0 +1,12 @@
+{
+  "name": "pi-cmdpos",
+  "version": "1.0.0",
+  "description": "Shell command-position matcher for pi guards: finds commands that would actually execute, ignoring quoted data",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.ts",
+  "exports": { ".": "./index.ts" },
+  "engines": { "node": ">=22.19.0" },
+  "scripts": { "test": "node --test test/matcher.test.ts" },
+  "keywords": ["pi", "shell", "command-position", "guard"]
+}
