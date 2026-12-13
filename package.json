@@ -4,9 +4,21 @@
   "description": "Shell command-position matcher for pi guards: finds commands that would actually execute, ignoring quoted data",
   "license": "MIT",
   "type": "module",
-  "main": "index.ts",
-  "exports": { ".": "./index.ts" },
-  "engines": { "node": ">=22.19.0" },
-  "scripts": { "test": "node --test test/matcher.test.ts" },
-  "keywords": ["pi", "shell", "command-position", "guard"]
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "build": "tsc index.ts --target ES2022 --module esnext --skipLibCheck",
+    "test": "npm run build && node --test test/matcher.test.ts"
+  },
+  "keywords": [
+    "pi",
+    "shell",
+    "command-position",
+    "guard"
+  ]
 }

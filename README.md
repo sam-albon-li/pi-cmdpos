@@ -28,3 +28,9 @@ git clone git@github.com:sam-albon-li/pi-cmdpos.git ~/.pi/agent/node_modules/pi-
 
 - `pi-guard-git-skill-load` (same owner) — blocks prose writes before a skill loads
 - `~/.pi/agent/extensions/gh-pr-edit-workaround.ts` (personal)
+
+## Layout
+
+`index.ts` is the source; `index.js` is the committed compiled entry — node
+refuses TypeScript inside `node_modules`, so consumers (pi and npm) load the
+`.js`. Run `npm run build` after editing the source, before committing.
